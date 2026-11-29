@@ -1,5 +1,14 @@
 [
   {
+    "id": "gva-2026-11-27-kentucky-louisville",
+    "date": "2026-11-27",
+    "state": "Kentucky",
+    "city": "Louisville",
+    "killed": 0,
+    "injured": 7,
+    "source": "gva"
+  },
+  {
     "id": "gva-2026-11-27-florida-orlando",
     "date": "2026-11-27",
     "state": "Florida",
