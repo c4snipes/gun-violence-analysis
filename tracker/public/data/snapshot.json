@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:34:51.220Z",
+  "generated_at": "2026-12-02T00:35:19.056Z",
   "window_days": 365,
   "totals_by_source": [
     {
@@ -1594,15 +1594,6 @@
       "source": "gva"
     },
     {
-      "id": "gva-2026-11-29-mississippi-byhalia",
-      "date": "2026-11-29",
-      "state": "Mississippi",
-      "city": "Byhalia",
-      "killed": 0,
-      "injured": 5,
-      "source": "gva"
-    },
-    {
       "id": "gva-2026-11-29-florida-winter-haven",
       "date": "2026-11-29",
       "state": "Florida",
@@ -1630,6 +1621,24 @@
       "source": "gva"
     },
     {
+      "id": "gva-2026-11-29-mississippi-byhalia",
+      "date": "2026-11-29",
+      "state": "Mississippi",
+      "city": "Byhalia",
+      "killed": 0,
+      "injured": 5,
+      "source": "gva"
+    },
+    {
+      "id": "gva-2026-11-27-alabama-decatur",
+      "date": "2026-11-27",
+      "state": "Alabama",
+      "city": "Decatur",
+      "killed": 0,
+      "injured": 4,
+      "source": "gva"
+    },
+    {
       "id": "gva-2026-11-27-kentucky-louisville",
       "date": "2026-11-27",
       "state": "Kentucky",
@@ -1645,15 +1654,6 @@
       "city": "Orlando",
       "killed": 1,
       "injured": 3,
-      "source": "gva"
-    },
-    {
-      "id": "gva-2026-11-27-alabama-decatur",
-      "date": "2026-11-27",
-      "state": "Alabama",
-      "city": "Decatur",
-      "killed": 0,
-      "injured": 4,
       "source": "gva"
     },
     {
@@ -5745,7 +5745,7 @@
     }
   ],
   "model": {
-    "fitted_at": "2026-11-30T17:34:16.382124+00:00",
+    "fitted_at": "2026-12-02T00:34:42.603797+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {

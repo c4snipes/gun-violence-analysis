@@ -468,5 +468,10 @@
     "queried_at": "2026-11-30T17:37:25.544Z",
     "had_results": true,
     "match": null
+  },
+  "gva-2026-11-29-washington-tacoma": {
+    "queried_at": "2026-12-02T00:36:21.496Z",
+    "had_results": false,
+    "match": null
   }
 }

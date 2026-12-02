@@ -9,15 +9,6 @@
     "source": "gva"
   },
   {
-    "id": "gva-2026-11-29-mississippi-byhalia",
-    "date": "2026-11-29",
-    "state": "Mississippi",
-    "city": "Byhalia",
-    "killed": 0,
-    "injured": 5,
-    "source": "gva"
-  },
-  {
     "id": "gva-2026-11-29-florida-winter-haven",
     "date": "2026-11-29",
     "state": "Florida",
@@ -45,6 +36,24 @@
     "source": "gva"
   },
   {
+    "id": "gva-2026-11-29-mississippi-byhalia",
+    "date": "2026-11-29",
+    "state": "Mississippi",
+    "city": "Byhalia",
+    "killed": 0,
+    "injured": 5,
+    "source": "gva"
+  },
+  {
+    "id": "gva-2026-11-27-alabama-decatur",
+    "date": "2026-11-27",
+    "state": "Alabama",
+    "city": "Decatur",
+    "killed": 0,
+    "injured": 4,
+    "source": "gva"
+  },
+  {
     "id": "gva-2026-11-27-kentucky-louisville",
     "date": "2026-11-27",
     "state": "Kentucky",
@@ -60,15 +69,6 @@
     "city": "Orlando",
     "killed": 1,
     "injured": 3,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2026-11-27-alabama-decatur",
-    "date": "2026-11-27",
-    "state": "Alabama",
-    "city": "Decatur",
-    "killed": 0,
-    "injured": 4,
     "source": "gva"
   },
   {
