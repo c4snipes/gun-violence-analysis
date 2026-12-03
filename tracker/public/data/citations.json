@@ -473,5 +473,10 @@
     "queried_at": "2026-12-02T00:36:21.496Z",
     "had_results": false,
     "match": null
+  },
+  "gva-2026-11-22-illinois-chicago": {
+    "queried_at": "2026-12-03T05:57:22.471Z",
+    "had_results": true,
+    "match": null
   }
 }
