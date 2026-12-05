@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T06:29:02.403Z",
+  "generated_at": "2026-12-05T14:49:08.119Z",
   "window_days": 365,
   "totals_by_source": [
     {
       "source": "gva",
       "incidents": 457,
       "killed": 439,
-      "injured": 1945,
-      "latest_incident_date": "2026-12-01"
+      "injured": 1947,
+      "latest_incident_date": "2026-12-04"
     },
     {
       "source": "mother_jones",
@@ -1247,10 +1247,10 @@
       "population": 5650232,
       "counts_by_source": {
         "gva": {
-          "incidents": 12,
+          "incidents": 11,
           "killed": 5,
-          "injured": 57,
-          "per_100k": 0.2123806597675989
+          "injured": 53,
+          "per_100k": 0.19468227145363237
         },
         "mother_jones": {
           "incidents": 0,
@@ -1340,10 +1340,10 @@
       "population": 32101064,
       "counts_by_source": {
         "gva": {
-          "incidents": 47,
+          "incidents": 48,
           "killed": 54,
-          "injured": 208,
-          "per_100k": 0.14641259242995808
+          "injured": 214,
+          "per_100k": 0.14952775397102103
         },
         "mother_jones": {
           "incidents": 1,
@@ -1584,6 +1584,15 @@
     }
   ],
   "recent_incidents": [
+    {
+      "id": "gva-2026-12-04-texas-conroe",
+      "date": "2026-12-04",
+      "state": "Texas",
+      "city": "Conroe",
+      "killed": 0,
+      "injured": 6,
+      "source": "gva"
+    },
     {
       "id": "gva-2026-12-01-new-jersey-manahawkin",
       "date": "2026-12-01",
@@ -5742,19 +5751,10 @@
       "killed": 1,
       "injured": 3,
       "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-05-south-carolina-union",
-      "date": "2025-12-05",
-      "state": "South Carolina",
-      "city": "Union",
-      "killed": 0,
-      "injured": 4,
-      "source": "gva"
     }
   ],
   "model": {
-    "fitted_at": "2026-12-04T06:28:11.177034+00:00",
+    "fitted_at": "2026-12-05T14:48:31.762651+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {

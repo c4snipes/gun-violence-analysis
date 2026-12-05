@@ -1,5 +1,14 @@
 [
   {
+    "id": "gva-2026-12-04-texas-conroe",
+    "date": "2026-12-04",
+    "state": "Texas",
+    "city": "Conroe",
+    "killed": 0,
+    "injured": 6,
+    "source": "gva"
+  },
+  {
     "id": "gva-2026-12-01-new-jersey-manahawkin",
     "date": "2026-12-01",
     "state": "New Jersey",
