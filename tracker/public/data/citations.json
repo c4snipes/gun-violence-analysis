@@ -493,5 +493,10 @@
     "queried_at": "2026-12-05T14:51:34.302Z",
     "had_results": true,
     "match": null
+  },
+  "gva-2026-11-21-california-strathmore": {
+    "queried_at": "2026-12-06T14:50:02.051Z",
+    "had_results": true,
+    "match": null
   }
 }

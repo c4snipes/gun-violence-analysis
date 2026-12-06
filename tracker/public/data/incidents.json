@@ -1,5 +1,23 @@
 [
   {
+    "id": "gva-2026-12-05-arizona-phoenix",
+    "date": "2026-12-05",
+    "state": "Arizona",
+    "city": "Phoenix",
+    "killed": 0,
+    "injured": 4,
+    "source": "gva"
+  },
+  {
+    "id": "gva-2026-12-05-nebraska-omaha",
+    "date": "2026-12-05",
+    "state": "Nebraska",
+    "city": "Omaha",
+    "killed": 0,
+    "injured": 5,
+    "source": "gva"
+  },
+  {
     "id": "gva-2026-12-04-texas-conroe",
     "date": "2026-12-04",
     "state": "Texas",
@@ -63,15 +81,6 @@
     "source": "gva"
   },
   {
-    "id": "gva-2026-11-27-alabama-decatur",
-    "date": "2026-11-27",
-    "state": "Alabama",
-    "city": "Decatur",
-    "killed": 0,
-    "injured": 4,
-    "source": "gva"
-  },
-  {
     "id": "gva-2026-11-27-kentucky-louisville",
     "date": "2026-11-27",
     "state": "Kentucky",
@@ -87,6 +96,15 @@
     "city": "Orlando",
     "killed": 1,
     "injured": 3,
+    "source": "gva"
+  },
+  {
+    "id": "gva-2026-11-27-alabama-decatur",
+    "date": "2026-11-27",
+    "state": "Alabama",
+    "city": "Decatur",
+    "killed": 0,
+    "injured": 4,
     "source": "gva"
   },
   {
@@ -243,15 +261,6 @@
     "source": "gva"
   },
   {
-    "id": "gva-2026-11-01-illinois-bloomington",
-    "date": "2026-11-01",
-    "state": "Illinois",
-    "city": "Bloomington",
-    "killed": 1,
-    "injured": 8,
-    "source": "gva"
-  },
-  {
     "id": "gva-2026-11-01-illinois-madison",
     "date": "2026-11-01",
     "state": "Illinois",
@@ -267,6 +276,15 @@
     "city": "Bloomington",
     "killed": 0,
     "injured": 7,
+    "source": "gva"
+  },
+  {
+    "id": "gva-2026-11-01-illinois-bloomington",
+    "date": "2026-11-01",
+    "state": "Illinois",
+    "city": "Bloomington",
+    "killed": 1,
+    "injured": 8,
     "source": "gva"
   },
   {
@@ -4165,15 +4183,6 @@
     "city": "Dallas",
     "killed": 1,
     "injured": 3,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-05-south-carolina-union",
-    "date": "2025-12-05",
-    "state": "South Carolina",
-    "city": "Union",
-    "killed": 0,
-    "injured": 4,
     "source": "gva"
   },
   {
