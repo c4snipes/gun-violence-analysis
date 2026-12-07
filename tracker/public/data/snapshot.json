@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T14:47:59.053Z",
+  "generated_at": "2026-12-07T17:42:05.384Z",
   "window_days": 365,
   "totals_by_source": [
     {
       "source": "gva",
-      "incidents": 456,
-      "killed": 434,
-      "injured": 1949,
-      "latest_incident_date": "2026-12-05"
+      "incidents": 455,
+      "killed": 433,
+      "injured": 1944,
+      "latest_incident_date": "2026-12-06"
     },
     {
       "source": "mother_jones",
@@ -162,10 +162,10 @@
       "population": 39345844,
       "counts_by_source": {
         "gva": {
-          "incidents": 29,
-          "killed": 17,
-          "injured": 126,
-          "per_100k": 0.07370537025460681
+          "incidents": 28,
+          "killed": 16,
+          "injured": 123,
+          "per_100k": 0.07116380576306865
         },
         "mother_jones": {
           "incidents": 1,
@@ -286,10 +286,10 @@
       "population": 23659198,
       "counts_by_source": {
         "gva": {
-          "incidents": 29,
-          "killed": 24,
-          "injured": 121,
-          "per_100k": 0.12257389282595293
+          "incidents": 28,
+          "killed": 23,
+          "injured": 117,
+          "per_100k": 0.11834720686643731
         },
         "mother_jones": {
           "incidents": 0,
@@ -782,10 +782,10 @@
       "population": 6297538,
       "counts_by_source": {
         "gva": {
-          "incidents": 15,
-          "killed": 16,
-          "injured": 56,
-          "per_100k": 0.23818832057861342
+          "incidents": 16,
+          "killed": 17,
+          "injured": 59,
+          "per_100k": 0.254067541950521
         },
         "mother_jones": {
           "incidents": 0,
@@ -846,7 +846,7 @@
         "gva": {
           "incidents": 1,
           "killed": 0,
-          "injured": 5,
+          "injured": 4,
           "per_100k": 0.04925086964723079
         },
         "mother_jones": {
@@ -1585,12 +1585,12 @@
   ],
   "recent_incidents": [
     {
-      "id": "gva-2026-12-05-arizona-phoenix",
-      "date": "2026-12-05",
-      "state": "Arizona",
-      "city": "Phoenix",
-      "killed": 0,
-      "injured": 4,
+      "id": "gva-2026-12-06-missouri-saint-louis",
+      "date": "2026-12-06",
+      "state": "Missouri",
+      "city": "Saint Louis",
+      "killed": 1,
+      "injured": 3,
       "source": "gva"
     },
     {
@@ -1599,7 +1599,16 @@
       "state": "Nebraska",
       "city": "Omaha",
       "killed": 0,
-      "injured": 5,
+      "injured": 4,
+      "source": "gva"
+    },
+    {
+      "id": "gva-2026-12-05-arizona-phoenix",
+      "date": "2026-12-05",
+      "state": "Arizona",
+      "city": "Phoenix",
+      "killed": 0,
+      "injured": 4,
       "source": "gva"
     },
     {
@@ -5724,28 +5733,10 @@
       "killed": 2,
       "injured": 2,
       "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-07-california-san-jose",
-      "date": "2025-12-07",
-      "state": "California",
-      "city": "San Jose",
-      "killed": 1,
-      "injured": 3,
-      "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-07-florida-clearwater",
-      "date": "2025-12-07",
-      "state": "Florida",
-      "city": "Clearwater",
-      "killed": 1,
-      "injured": 4,
-      "source": "gva"
     }
   ],
   "model": {
-    "fitted_at": "2026-12-06T14:47:23.867066+00:00",
+    "fitted_at": "2026-12-07T17:41:30.233598+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {

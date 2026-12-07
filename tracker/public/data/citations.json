@@ -498,5 +498,15 @@
     "queried_at": "2026-12-06T14:50:02.051Z",
     "had_results": true,
     "match": null
+  },
+  "gva-2026-11-29-colorado-cortez": {
+    "queried_at": "2026-12-07T17:43:51.304Z",
+    "had_results": true,
+    "match": {
+      "title": "3 killed in shooting at McDonald in Cortez , Colorado ; suspect found dead",
+      "url": "https://bnonews.com/index.php/2026/11/3-killed-in-shooting-at-mcdonalds-in-cortez-colorado-suspect-found-dead/",
+      "source_domain": "bnonews.com",
+      "published_at": "20261130T023000Z"
+    }
   }
 }

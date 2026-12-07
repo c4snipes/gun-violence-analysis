@@ -1,11 +1,11 @@
 [
   {
-    "id": "gva-2026-12-05-arizona-phoenix",
-    "date": "2026-12-05",
-    "state": "Arizona",
-    "city": "Phoenix",
-    "killed": 0,
-    "injured": 4,
+    "id": "gva-2026-12-06-missouri-saint-louis",
+    "date": "2026-12-06",
+    "state": "Missouri",
+    "city": "Saint Louis",
+    "killed": 1,
+    "injured": 3,
     "source": "gva"
   },
   {
@@ -14,7 +14,16 @@
     "state": "Nebraska",
     "city": "Omaha",
     "killed": 0,
-    "injured": 5,
+    "injured": 4,
+    "source": "gva"
+  },
+  {
+    "id": "gva-2026-12-05-arizona-phoenix",
+    "date": "2026-12-05",
+    "state": "Arizona",
+    "city": "Phoenix",
+    "killed": 0,
+    "injured": 4,
     "source": "gva"
   },
   {
@@ -4156,33 +4165,6 @@
     "city": "Clearwater",
     "killed": 1,
     "injured": 4,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-06-michigan-muskegon",
-    "date": "2025-12-06",
-    "state": "Michigan",
-    "city": "Muskegon",
-    "killed": 2,
-    "injured": 2,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-06-maryland-baltimore",
-    "date": "2025-12-06",
-    "state": "Maryland",
-    "city": "Baltimore",
-    "killed": 2,
-    "injured": 2,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-06-texas-dallas",
-    "date": "2025-12-06",
-    "state": "Texas",
-    "city": "Dallas",
-    "killed": 1,
-    "injured": 3,
     "source": "gva"
   },
   {
