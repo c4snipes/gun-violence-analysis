@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T17:42:05.384Z",
+  "generated_at": "2026-12-08T17:19:38.787Z",
   "window_days": 365,
   "totals_by_source": [
     {
       "source": "gva",
       "incidents": 455,
-      "killed": 433,
-      "injured": 1944,
-      "latest_incident_date": "2026-12-06"
+      "killed": 432,
+      "injured": 1945,
+      "latest_incident_date": "2026-12-07"
     },
     {
       "source": "mother_jones",
@@ -101,8 +101,8 @@
       "counts_by_source": {
         "gva": {
           "incidents": 8,
-          "killed": 1,
-          "injured": 37,
+          "killed": 2,
+          "injured": 36,
           "per_100k": 0.10401481587037258
         },
         "mother_jones": {
@@ -813,10 +813,10 @@
       "population": 1151831,
       "counts_by_source": {
         "gva": {
-          "incidents": 2,
-          "killed": 10,
-          "injured": 2,
-          "per_100k": 0.17363658383912223
+          "incidents": 1,
+          "killed": 8,
+          "injured": 0,
+          "per_100k": 0.08681829191956111
         },
         "mother_jones": {
           "incidents": 0,
@@ -1092,10 +1092,10 @@
       "population": 11940399,
       "counts_by_source": {
         "gva": {
-          "incidents": 19,
+          "incidents": 20,
           "killed": 13,
-          "injured": 83,
-          "per_100k": 0.15912366077549
+          "injured": 87,
+          "per_100k": 0.16749859028998948
         },
         "mother_jones": {
           "incidents": 0,
@@ -1585,6 +1585,15 @@
   ],
   "recent_incidents": [
     {
+      "id": "gva-2026-12-07-ohio-cleveland",
+      "date": "2026-12-07",
+      "state": "Ohio",
+      "city": "Cleveland",
+      "killed": 0,
+      "injured": 4,
+      "source": "gva"
+    },
+    {
       "id": "gva-2026-12-06-missouri-saint-louis",
       "date": "2026-12-06",
       "state": "Missouri",
@@ -1607,8 +1616,8 @@
       "date": "2026-12-05",
       "state": "Arizona",
       "city": "Phoenix",
-      "killed": 0,
-      "injured": 4,
+      "killed": 1,
+      "injured": 3,
       "source": "gva"
     },
     {
@@ -5724,19 +5733,10 @@
       "source": "mother_jones",
       "url": "https://www.nytimes.com/2025/12/19/us/mit-professor-shooting-suspect-portugal-lisbon-physics.html",
       "summary": "Claudio Neves Valente, 48, a former student at Brown, opened fire inside the school of engineering, killing two victims and injuring nine others; two days later he shot and killed an MIT professor, who had been his former classmate in Portugal. After a six-day regional manhunt and a key tip from a reddit user, authorities found Neves Valente, dead from a self-inflicted gunshot wound, in a storage rental facility in New Hampshire."
-    },
-    {
-      "id": "gva-2025-12-08-montana-nye",
-      "date": "2025-12-08",
-      "state": "Montana",
-      "city": "Nye",
-      "killed": 2,
-      "injured": 2,
-      "source": "gva"
     }
   ],
   "model": {
-    "fitted_at": "2026-12-07T17:41:30.233598+00:00",
+    "fitted_at": "2026-12-08T17:19:05.175865+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {

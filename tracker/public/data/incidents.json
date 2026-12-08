@@ -1,5 +1,14 @@
 [
   {
+    "id": "gva-2026-12-07-ohio-cleveland",
+    "date": "2026-12-07",
+    "state": "Ohio",
+    "city": "Cleveland",
+    "killed": 0,
+    "injured": 4,
+    "source": "gva"
+  },
+  {
     "id": "gva-2026-12-06-missouri-saint-louis",
     "date": "2026-12-06",
     "state": "Missouri",
@@ -22,8 +31,8 @@
     "date": "2026-12-05",
     "state": "Arizona",
     "city": "Phoenix",
-    "killed": 0,
-    "injured": 4,
+    "killed": 1,
+    "injured": 3,
     "source": "gva"
   },
   {
@@ -4147,24 +4156,6 @@
     "city": "Nye",
     "killed": 2,
     "injured": 2,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-07-california-san-jose",
-    "date": "2025-12-07",
-    "state": "California",
-    "city": "San Jose",
-    "killed": 1,
-    "injured": 3,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-07-florida-clearwater",
-    "date": "2025-12-07",
-    "state": "Florida",
-    "city": "Clearwater",
-    "killed": 1,
-    "injured": 4,
     "source": "gva"
   },
   {
