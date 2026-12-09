@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:19:38.787Z",
+  "generated_at": "2026-12-09T19:32:48.780Z",
   "window_days": 365,
   "totals_by_source": [
     {
@@ -4624,6 +4624,15 @@
       "source": "gva"
     },
     {
+      "id": "gva-2026-04-11-virginia-virginia-beach",
+      "date": "2026-04-11",
+      "state": "Virginia",
+      "city": "Virginia Beach",
+      "killed": 0,
+      "injured": 7,
+      "source": "gva"
+    },
+    {
       "id": "gva-2026-04-11-new-jersey-union",
       "date": "2026-04-11",
       "state": "New Jersey",
@@ -4639,15 +4648,6 @@
       "city": "Fort Wayne",
       "killed": 1,
       "injured": 4,
-      "source": "gva"
-    },
-    {
-      "id": "gva-2026-04-11-virginia-virginia-beach",
-      "date": "2026-04-11",
-      "state": "Virginia",
-      "city": "Virginia Beach",
-      "killed": 0,
-      "injured": 7,
       "source": "gva"
     },
     {
@@ -5736,7 +5736,7 @@
     }
   ],
   "model": {
-    "fitted_at": "2026-12-08T17:19:05.175865+00:00",
+    "fitted_at": "2026-12-09T19:32:16.951383+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {

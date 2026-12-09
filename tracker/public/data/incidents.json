@@ -3039,6 +3039,15 @@
     "source": "gva"
   },
   {
+    "id": "gva-2026-04-11-virginia-virginia-beach",
+    "date": "2026-04-11",
+    "state": "Virginia",
+    "city": "Virginia Beach",
+    "killed": 0,
+    "injured": 7,
+    "source": "gva"
+  },
+  {
     "id": "gva-2026-04-11-new-jersey-union",
     "date": "2026-04-11",
     "state": "New Jersey",
@@ -3054,15 +3063,6 @@
     "city": "Fort Wayne",
     "killed": 1,
     "injured": 4,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2026-04-11-virginia-virginia-beach",
-    "date": "2026-04-11",
-    "state": "Virginia",
-    "city": "Virginia Beach",
-    "killed": 0,
-    "injured": 7,
     "source": "gva"
   },
   {
@@ -4148,15 +4148,6 @@
     "source": "mother_jones",
     "url": "https://www.nytimes.com/2025/12/19/us/mit-professor-shooting-suspect-portugal-lisbon-physics.html",
     "summary": "Claudio Neves Valente, 48, a former student at Brown, opened fire inside the school of engineering, killing two victims and injuring nine others; two days later he shot and killed an MIT professor, who had been his former classmate in Portugal. After a six-day regional manhunt and a key tip from a reddit user, authorities found Neves Valente, dead from a self-inflicted gunshot wound, in a storage rental facility in New Hampshire."
-  },
-  {
-    "id": "gva-2025-12-08-montana-nye",
-    "date": "2025-12-08",
-    "state": "Montana",
-    "city": "Nye",
-    "killed": 2,
-    "injured": 2,
-    "source": "gva"
   },
   {
     "id": "mj-michigan-mormon-church-shooting",

@@ -508,5 +508,10 @@
       "source_domain": "bnonews.com",
       "published_at": "20261130T023000Z"
     }
+  },
+  "gva-2026-12-05-arizona-phoenix": {
+    "queried_at": "2026-12-09T19:34:14.620Z",
+    "had_results": false,
+    "match": null
   }
 }
