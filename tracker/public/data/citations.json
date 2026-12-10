@@ -513,5 +513,15 @@
     "queried_at": "2026-12-09T19:34:14.620Z",
     "had_results": false,
     "match": null
+  },
+  "gva-2026-12-06-missouri-saint-louis": {
+    "queried_at": "2026-12-10T21:32:49.567Z",
+    "had_results": false,
+    "match": null
+  },
+  "gva-2026-12-05-nebraska-omaha": {
+    "queried_at": "2026-12-10T21:33:14.694Z",
+    "had_results": true,
+    "match": null
   }
 }
