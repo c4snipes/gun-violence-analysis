@@ -523,5 +523,15 @@
     "queried_at": "2026-12-10T21:33:14.694Z",
     "had_results": true,
     "match": null
+  },
+  "gva-2026-12-09-wisconsin-milwaukee": {
+    "queried_at": "2026-12-11T22:33:05.621Z",
+    "had_results": false,
+    "match": null
+  },
+  "gva-2026-12-09-illinois-chicago": {
+    "queried_at": "2026-12-11T22:33:29.146Z",
+    "had_results": false,
+    "match": null
   }
 }
