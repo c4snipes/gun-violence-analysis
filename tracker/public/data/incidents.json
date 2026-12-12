@@ -1,5 +1,14 @@
 [
   {
+    "id": "gva-2026-12-11-tennessee-memphis",
+    "date": "2026-12-11",
+    "state": "Tennessee",
+    "city": "Memphis",
+    "killed": 2,
+    "injured": 3,
+    "source": "gva"
+  },
+  {
     "id": "gva-2026-12-09-wisconsin-milwaukee",
     "date": "2026-12-09",
     "state": "Wisconsin",

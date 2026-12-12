@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T22:32:51.086Z",
+  "generated_at": "2026-12-12T21:10:14.853Z",
   "window_days": 365,
   "totals_by_source": [
     {
       "source": "gva",
-      "incidents": 457,
-      "killed": 436,
-      "injured": 1950,
-      "latest_incident_date": "2026-12-09"
+      "incidents": 458,
+      "killed": 438,
+      "injured": 1953,
+      "latest_incident_date": "2026-12-11"
     },
     {
       "source": "mother_jones",
@@ -1309,10 +1309,10 @@
       "population": 7378861,
       "counts_by_source": {
         "gva": {
-          "incidents": 10,
-          "killed": 7,
-          "injured": 49,
-          "per_100k": 0.13552227098464112
+          "incidents": 11,
+          "killed": 9,
+          "injured": 52,
+          "per_100k": 0.14907449808310524
         },
         "mother_jones": {
           "incidents": 0,
@@ -1584,6 +1584,15 @@
     }
   ],
   "recent_incidents": [
+    {
+      "id": "gva-2026-12-11-tennessee-memphis",
+      "date": "2026-12-11",
+      "state": "Tennessee",
+      "city": "Memphis",
+      "killed": 2,
+      "injured": 3,
+      "source": "gva"
+    },
     {
       "id": "gva-2026-12-09-wisconsin-milwaukee",
       "date": "2026-12-09",
@@ -5754,7 +5763,7 @@
     }
   ],
   "model": {
-    "fitted_at": "2026-12-11T22:32:16.943392+00:00",
+    "fitted_at": "2026-12-12T21:09:43.290578+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {
