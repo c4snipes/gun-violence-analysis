@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12T21:10:14.853Z",
+  "generated_at": "2026-12-13T20:31:07.702Z",
   "window_days": 365,
   "totals_by_source": [
     {
       "source": "gva",
-      "incidents": 458,
-      "killed": 438,
-      "injured": 1953,
+      "incidents": 457,
+      "killed": 435,
+      "injured": 1945,
       "latest_incident_date": "2026-12-11"
     },
     {
       "source": "mother_jones",
-      "incidents": 5,
-      "killed": 16,
-      "injured": 31,
+      "incidents": 4,
+      "killed": 13,
+      "injured": 22,
       "latest_incident_date": "2026-10-15"
     },
     {
@@ -1216,16 +1216,16 @@
       "population": 1118627,
       "counts_by_source": {
         "gva": {
-          "incidents": 3,
-          "killed": 6,
-          "injured": 15,
-          "per_100k": 0.2681859100486578
+          "incidents": 2,
+          "killed": 3,
+          "injured": 7,
+          "per_100k": 0.17879060669910526
         },
         "mother_jones": {
-          "incidents": 1,
-          "killed": 3,
-          "injured": 9,
-          "per_100k": 0.08939530334955263
+          "incidents": 0,
+          "killed": 0,
+          "injured": 0,
+          "per_100k": 0
         },
         "stanford_msa": {
           "incidents": 0,
@@ -5740,30 +5740,10 @@
       "killed": 1,
       "injured": 3,
       "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-13-rhode-island-providence",
-      "date": "2025-12-13",
-      "state": "Rhode Island",
-      "city": "Providence",
-      "killed": 3,
-      "injured": 8,
-      "source": "gva"
-    },
-    {
-      "id": "mj-brown-university-and-mit-shooting",
-      "date": "2025-12-13",
-      "state": "Rhode Island",
-      "city": "Providence",
-      "killed": 3,
-      "injured": 9,
-      "source": "mother_jones",
-      "url": "https://www.nytimes.com/2025/12/19/us/mit-professor-shooting-suspect-portugal-lisbon-physics.html",
-      "summary": "Claudio Neves Valente, 48, a former student at Brown, opened fire inside the school of engineering, killing two victims and injuring nine others; two days later he shot and killed an MIT professor, who had been his former classmate in Portugal. After a six-day regional manhunt and a key tip from a reddit user, authorities found Neves Valente, dead from a self-inflicted gunshot wound, in a storage rental facility in New Hampshire."
     }
   ],
   "model": {
-    "fitted_at": "2026-12-12T21:09:43.290578+00:00",
+    "fitted_at": "2026-12-13T20:30:34.565852+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {
