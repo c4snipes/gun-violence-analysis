@@ -1,5 +1,23 @@
 [
   {
+    "id": "gva-2026-12-13-new-mexico-los-lunas",
+    "date": "2026-12-13",
+    "state": "New Mexico",
+    "city": "Los Lunas",
+    "killed": 0,
+    "injured": 4,
+    "source": "gva"
+  },
+  {
+    "id": "gva-2026-12-12-louisiana-baton-rouge",
+    "date": "2026-12-12",
+    "state": "Louisiana",
+    "city": "Baton Rouge",
+    "killed": 1,
+    "injured": 3,
+    "source": "gva"
+  },
+  {
     "id": "gva-2026-12-11-tennessee-memphis",
     "date": "2026-12-11",
     "state": "Tennessee",
@@ -4154,15 +4172,6 @@
     "city": "Cleveland",
     "killed": 1,
     "injured": 3,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-13-rhode-island-providence",
-    "date": "2025-12-13",
-    "state": "Rhode Island",
-    "city": "Providence",
-    "killed": 3,
-    "injured": 8,
     "source": "gva"
   },
   {
