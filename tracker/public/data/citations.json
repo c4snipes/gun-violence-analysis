@@ -553,5 +553,10 @@
     "queried_at": "2026-12-16T01:43:59.495Z",
     "had_results": false,
     "match": null
+  },
+  "gva-2026-12-15-south-carolina-charleston": {
+    "queried_at": "2026-12-16T16:24:50.445Z",
+    "had_results": true,
+    "match": null
   }
 }
