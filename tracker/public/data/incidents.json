@@ -1,5 +1,14 @@
 [
   {
+    "id": "gva-2026-12-15-south-carolina-charleston",
+    "date": "2026-12-15",
+    "state": "South Carolina",
+    "city": "Charleston",
+    "killed": 1,
+    "injured": 3,
+    "source": "gva"
+  },
+  {
     "id": "gva-2026-12-13-new-mexico-los-lunas",
     "date": "2026-12-13",
     "state": "New Mexico",
@@ -13,8 +22,8 @@
     "date": "2026-12-12",
     "state": "Louisiana",
     "city": "Baton Rouge",
-    "killed": 1,
-    "injured": 3,
+    "killed": 2,
+    "injured": 2,
     "source": "gva"
   },
   {
@@ -23,7 +32,7 @@
     "state": "Tennessee",
     "city": "Memphis",
     "killed": 2,
-    "injured": 3,
+    "injured": 2,
     "source": "gva"
   },
   {
@@ -4145,33 +4154,6 @@
     "city": "Oakland",
     "killed": 0,
     "injured": 4,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-15-maryland-baltimore",
-    "date": "2025-12-15",
-    "state": "Maryland",
-    "city": "Baltimore",
-    "killed": 1,
-    "injured": 4,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-14-new-york-brooklyn",
-    "date": "2025-12-14",
-    "state": "New York",
-    "city": "Brooklyn",
-    "killed": 0,
-    "injured": 6,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-14-ohio-cleveland",
-    "date": "2025-12-14",
-    "state": "Ohio",
-    "city": "Cleveland",
-    "killed": 1,
-    "injured": 3,
     "source": "gva"
   },
   {
