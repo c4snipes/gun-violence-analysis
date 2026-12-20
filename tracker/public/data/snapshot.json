@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T11:09:09.682Z",
+  "generated_at": "2026-12-20T11:18:34.107Z",
   "window_days": 365,
   "totals_by_source": [
     {
       "source": "gva",
-      "incidents": 456,
+      "incidents": 454,
       "killed": 434,
-      "injured": 1938,
+      "injured": 1929,
       "latest_incident_date": "2026-12-15"
     },
     {
@@ -162,10 +162,10 @@
       "population": 39345844,
       "counts_by_source": {
         "gva": {
-          "incidents": 28,
+          "incidents": 27,
           "killed": 16,
-          "injured": 123,
-          "per_100k": 0.07116380576306865
+          "injured": 119,
+          "per_100k": 0.06862224127153048
         },
         "mother_jones": {
           "incidents": 1,
@@ -286,10 +286,10 @@
       "population": 23659198,
       "counts_by_source": {
         "gva": {
-          "incidents": 28,
+          "incidents": 27,
           "killed": 23,
-          "injured": 117,
-          "per_100k": 0.11834720686643731
+          "injured": 112,
+          "per_100k": 0.1141205209069217
         },
         "mother_jones": {
           "incidents": 0,
@@ -5713,28 +5713,10 @@
       "killed": 1,
       "injured": 4,
       "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-20-florida-jacksonville",
-      "date": "2025-12-20",
-      "state": "Florida",
-      "city": "Jacksonville",
-      "killed": 0,
-      "injured": 5,
-      "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-20-california-oakland",
-      "date": "2025-12-20",
-      "state": "California",
-      "city": "Oakland",
-      "killed": 0,
-      "injured": 4,
-      "source": "gva"
     }
   ],
   "model": {
-    "fitted_at": "2026-12-19T11:08:34.652192+00:00",
+    "fitted_at": "2026-12-20T11:17:58.975674+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {

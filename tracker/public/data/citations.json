@@ -568,5 +568,10 @@
     "queried_at": "2026-12-19T11:09:49.135Z",
     "had_results": false,
     "match": null
+  },
+  "gva-2026-12-11-tennessee-memphis": {
+    "queried_at": "2026-12-20T11:18:48.171Z",
+    "had_results": false,
+    "match": null
   }
 }
