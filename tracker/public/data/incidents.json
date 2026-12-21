@@ -94,8 +94,8 @@
     "date": "2026-12-01",
     "state": "New Jersey",
     "city": "Manahawkin",
-    "killed": 3,
-    "injured": 2,
+    "killed": 4,
+    "injured": 1,
     "source": "gva"
   },
   {
@@ -4126,24 +4126,6 @@
     "state": "Georgia",
     "city": "Albany",
     "killed": 1,
-    "injured": 4,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-20-florida-jacksonville",
-    "date": "2025-12-20",
-    "state": "Florida",
-    "city": "Jacksonville",
-    "killed": 0,
-    "injured": 5,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-20-california-oakland",
-    "date": "2025-12-20",
-    "state": "California",
-    "city": "Oakland",
-    "killed": 0,
     "injured": 4,
     "source": "gva"
   },

@@ -573,5 +573,15 @@
     "queried_at": "2026-12-20T11:18:48.171Z",
     "had_results": false,
     "match": null
+  },
+  "gva-2026-10-10-michigan-detroit": {
+    "queried_at": "2026-12-21T13:43:24.413Z",
+    "had_results": false,
+    "match": null
+  },
+  "gva-2026-10-09-maryland-baltimore": {
+    "queried_at": "2026-12-21T13:44:10.084Z",
+    "had_results": false,
+    "match": null
   }
 }
