@@ -583,5 +583,10 @@
     "queried_at": "2026-12-21T13:44:10.084Z",
     "had_results": false,
     "match": null
+  },
+  "gva-2026-10-10-arkansas-little-rock": {
+    "queried_at": "2026-12-22T13:07:15.965Z",
+    "had_results": false,
+    "match": null
   }
 }
