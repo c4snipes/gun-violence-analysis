@@ -588,5 +588,15 @@
     "queried_at": "2026-12-22T13:07:15.965Z",
     "had_results": false,
     "match": null
+  },
+  "gva-2026-11-01-north-carolina-durham": {
+    "queried_at": "2026-12-24T12:55:49.309Z",
+    "had_results": false,
+    "match": null
+  },
+  "gva-2026-10-07-mississippi-batesville": {
+    "queried_at": "2026-12-24T12:57:39.611Z",
+    "had_results": false,
+    "match": null
   }
 }

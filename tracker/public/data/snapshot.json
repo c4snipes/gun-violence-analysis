@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T12:48:33.118Z",
+  "generated_at": "2026-12-24T12:54:50.303Z",
   "window_days": 365,
   "totals_by_source": [
     {
       "source": "gva",
-      "incidents": 453,
-      "killed": 434,
-      "injured": 1924,
+      "incidents": 449,
+      "killed": 429,
+      "injured": 1912,
       "latest_incident_date": "2026-12-15"
     },
     {
@@ -38,10 +38,10 @@
       "population": 5223121,
       "counts_by_source": {
         "gva": {
-          "incidents": 13,
+          "incidents": 12,
           "killed": 8,
-          "injured": 59,
-          "per_100k": 0.2488933340812897
+          "injured": 55,
+          "per_100k": 0.22974769299811357
         },
         "mother_jones": {
           "incidents": 0,
@@ -193,10 +193,10 @@
       "population": 6036620,
       "counts_by_source": {
         "gva": {
-          "incidents": 6,
-          "killed": 10,
-          "injured": 21,
-          "per_100k": 0.09939336913703364
+          "incidents": 5,
+          "killed": 8,
+          "injured": 18,
+          "per_100k": 0.0828278076141947
         },
         "mother_jones": {
           "incidents": 0,
@@ -410,10 +410,10 @@
       "population": 12735249,
       "counts_by_source": {
         "gva": {
-          "incidents": 28,
-          "killed": 30,
-          "injured": 124,
-          "per_100k": 0.2198622107820585
+          "incidents": 27,
+          "killed": 29,
+          "injured": 121,
+          "per_100k": 0.21200998896841355
         },
         "mother_jones": {
           "incidents": 0,
@@ -751,10 +751,10 @@
       "population": 2958148,
       "counts_by_source": {
         "gva": {
-          "incidents": 16,
-          "killed": 19,
-          "injured": 63,
-          "per_100k": 0.5408789553463856
+          "incidents": 15,
+          "killed": 17,
+          "injured": 61,
+          "per_100k": 0.5070740206372366
         },
         "mother_jones": {
           "incidents": 0,
@@ -5668,46 +5668,10 @@
       "killed": 1,
       "injured": 4,
       "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-24-colorado-aurora",
-      "date": "2025-12-24",
-      "state": "Colorado",
-      "city": "Aurora",
-      "killed": 2,
-      "injured": 3,
-      "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-24-alabama-jacksonville",
-      "date": "2025-12-24",
-      "state": "Alabama",
-      "city": "Jacksonville",
-      "killed": 0,
-      "injured": 4,
-      "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-24-mississippi-greenwood",
-      "date": "2025-12-24",
-      "state": "Mississippi",
-      "city": "Greenwood",
-      "killed": 2,
-      "injured": 2,
-      "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-24-illinois-chicago",
-      "date": "2025-12-24",
-      "state": "Illinois",
-      "city": "Chicago",
-      "killed": 1,
-      "injured": 3,
-      "source": "gva"
     }
   ],
   "model": {
-    "fitted_at": "2026-12-23T12:48:00.248851+00:00",
+    "fitted_at": "2026-12-24T12:54:16.925816+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {
