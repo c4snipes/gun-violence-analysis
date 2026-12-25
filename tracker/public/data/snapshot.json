@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T12:54:50.303Z",
+  "generated_at": "2026-12-25T12:45:40.784Z",
   "window_days": 365,
   "totals_by_source": [
     {
       "source": "gva",
-      "incidents": 449,
-      "killed": 429,
-      "injured": 1912,
+      "incidents": 448,
+      "killed": 428,
+      "injured": 1908,
       "latest_incident_date": "2026-12-15"
     },
     {
@@ -162,10 +162,10 @@
       "population": 39345844,
       "counts_by_source": {
         "gva": {
-          "incidents": 27,
-          "killed": 16,
-          "injured": 119,
-          "per_100k": 0.06862224127153048
+          "incidents": 26,
+          "killed": 15,
+          "injured": 115,
+          "per_100k": 0.06608067677999231
         },
         "mother_jones": {
           "incidents": 1,
@@ -5659,19 +5659,10 @@
       "killed": 1,
       "injured": 3,
       "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-25-california-lancaster",
-      "date": "2025-12-25",
-      "state": "California",
-      "city": "Lancaster",
-      "killed": 1,
-      "injured": 4,
-      "source": "gva"
     }
   ],
   "model": {
-    "fitted_at": "2026-12-24T12:54:16.925816+00:00",
+    "fitted_at": "2026-12-25T12:45:05.987452+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {

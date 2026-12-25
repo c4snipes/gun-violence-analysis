@@ -4085,42 +4085,6 @@
     "source": "gva"
   },
   {
-    "id": "gva-2025-12-24-colorado-aurora",
-    "date": "2025-12-24",
-    "state": "Colorado",
-    "city": "Aurora",
-    "killed": 2,
-    "injured": 3,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-24-alabama-jacksonville",
-    "date": "2025-12-24",
-    "state": "Alabama",
-    "city": "Jacksonville",
-    "killed": 0,
-    "injured": 4,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-24-mississippi-greenwood",
-    "date": "2025-12-24",
-    "state": "Mississippi",
-    "city": "Greenwood",
-    "killed": 2,
-    "injured": 2,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-24-illinois-chicago",
-    "date": "2025-12-24",
-    "state": "Illinois",
-    "city": "Chicago",
-    "killed": 1,
-    "injured": 3,
-    "source": "gva"
-  },
-  {
     "id": "mj-brown-university-and-mit-shooting",
     "date": "2025-12-13",
     "state": "Rhode Island",
