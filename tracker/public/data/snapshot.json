@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T12:45:40.784Z",
+  "generated_at": "2026-12-26T12:02:26.847Z",
   "window_days": 365,
   "totals_by_source": [
     {
       "source": "gva",
-      "incidents": 448,
-      "killed": 428,
-      "injured": 1908,
+      "incidents": 447,
+      "killed": 427,
+      "injured": 1905,
       "latest_incident_date": "2026-12-15"
     },
     {
@@ -162,10 +162,10 @@
       "population": 39345844,
       "counts_by_source": {
         "gva": {
-          "incidents": 26,
-          "killed": 15,
-          "injured": 115,
-          "per_100k": 0.06608067677999231
+          "incidents": 25,
+          "killed": 14,
+          "injured": 112,
+          "per_100k": 0.06353911228845416
         },
         "mother_jones": {
           "incidents": 1,
@@ -5650,19 +5650,10 @@
       "killed": 1,
       "injured": 3,
       "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-26-california-san-jose",
-      "date": "2025-12-26",
-      "state": "California",
-      "city": "San Jose",
-      "killed": 1,
-      "injured": 3,
-      "source": "gva"
     }
   ],
   "model": {
-    "fitted_at": "2026-12-25T12:45:05.987452+00:00",
+    "fitted_at": "2026-12-26T12:01:53.182221+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {
