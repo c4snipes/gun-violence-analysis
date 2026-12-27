@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T12:02:26.847Z",
+  "generated_at": "2026-12-27T12:14:53.850Z",
   "window_days": 365,
   "totals_by_source": [
     {
       "source": "gva",
-      "incidents": 447,
-      "killed": 427,
-      "injured": 1905,
+      "incidents": 446,
+      "killed": 426,
+      "injured": 1902,
       "latest_incident_date": "2026-12-15"
     },
     {
@@ -1340,10 +1340,10 @@
       "population": 32101064,
       "counts_by_source": {
         "gva": {
-          "incidents": 47,
-          "killed": 53,
-          "injured": 211,
-          "per_100k": 0.14641259242995808
+          "incidents": 46,
+          "killed": 52,
+          "injured": 208,
+          "per_100k": 0.14329743088889513
         },
         "mother_jones": {
           "incidents": 1,
@@ -5641,19 +5641,10 @@
       "killed": 1,
       "injured": 3,
       "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-27-texas-el-paso-(socorro)",
-      "date": "2025-12-27",
-      "state": "Texas",
-      "city": "El Paso (Socorro)",
-      "killed": 1,
-      "injured": 3,
-      "source": "gva"
     }
   ],
   "model": {
-    "fitted_at": "2026-12-26T12:01:53.182221+00:00",
+    "fitted_at": "2026-12-27T12:14:19.279482+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {
