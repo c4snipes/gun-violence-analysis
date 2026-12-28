@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T12:14:53.850Z",
+  "generated_at": "2026-12-28T14:58:29.087Z",
   "window_days": 365,
   "totals_by_source": [
     {
       "source": "gva",
-      "incidents": 446,
-      "killed": 426,
-      "injured": 1902,
+      "incidents": 443,
+      "killed": 424,
+      "injured": 1891,
       "latest_incident_date": "2026-12-15"
     },
     {
@@ -100,10 +100,10 @@
       "population": 7691212,
       "counts_by_source": {
         "gva": {
-          "incidents": 8,
-          "killed": 2,
-          "injured": 36,
-          "per_100k": 0.10401481587037258
+          "incidents": 7,
+          "killed": 1,
+          "injured": 33,
+          "per_100k": 0.091012963886576
         },
         "mother_jones": {
           "incidents": 0,
@@ -286,10 +286,10 @@
       "population": 23659198,
       "counts_by_source": {
         "gva": {
-          "incidents": 27,
+          "incidents": 26,
           "killed": 23,
-          "injured": 112,
-          "per_100k": 0.1141205209069217
+          "injured": 107,
+          "per_100k": 0.10989383494740607
         },
         "mother_jones": {
           "incidents": 0,
@@ -410,10 +410,10 @@
       "population": 12735249,
       "counts_by_source": {
         "gva": {
-          "incidents": 27,
-          "killed": 29,
-          "injured": 121,
-          "per_100k": 0.21200998896841355
+          "incidents": 26,
+          "killed": 28,
+          "injured": 118,
+          "per_100k": 0.2041577671547686
         },
         "mother_jones": {
           "incidents": 0,
@@ -5614,37 +5614,10 @@
       "killed": 1,
       "injured": 3,
       "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-28-arizona-phoenix",
-      "date": "2025-12-28",
-      "state": "Arizona",
-      "city": "Phoenix",
-      "killed": 1,
-      "injured": 3,
-      "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-28-florida-fort-lauderdale",
-      "date": "2025-12-28",
-      "state": "Florida",
-      "city": "Fort Lauderdale",
-      "killed": 0,
-      "injured": 5,
-      "source": "gva"
-    },
-    {
-      "id": "gva-2025-12-28-illinois-chicago",
-      "date": "2025-12-28",
-      "state": "Illinois",
-      "city": "Chicago",
-      "killed": 1,
-      "injured": 3,
-      "source": "gva"
     }
   ],
   "model": {
-    "fitted_at": "2026-12-27T12:14:19.279482+00:00",
+    "fitted_at": "2026-12-28T14:57:53.785330+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {
