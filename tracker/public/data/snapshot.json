@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T14:58:29.087Z",
+  "generated_at": "2026-12-29T14:05:21.802Z",
   "window_days": 365,
   "totals_by_source": [
     {
       "source": "gva",
-      "incidents": 443,
-      "killed": 424,
-      "injured": 1891,
-      "latest_incident_date": "2026-12-15"
+      "incidents": 444,
+      "killed": 425,
+      "injured": 1896,
+      "latest_incident_date": "2026-12-27"
     },
     {
       "source": "mother_jones",
@@ -162,10 +162,10 @@
       "population": 39345844,
       "counts_by_source": {
         "gva": {
-          "incidents": 25,
-          "killed": 14,
-          "injured": 112,
-          "per_100k": 0.06353911228845416
+          "incidents": 26,
+          "killed": 15,
+          "injured": 117,
+          "per_100k": 0.06608067677999231
         },
         "mother_jones": {
           "incidents": 1,
@@ -1584,6 +1584,15 @@
     }
   ],
   "recent_incidents": [
+    {
+      "id": "gva-2026-12-27-california-french-camp",
+      "date": "2026-12-27",
+      "state": "California",
+      "city": "French Camp",
+      "killed": 1,
+      "injured": 5,
+      "source": "gva"
+    },
     {
       "id": "gva-2026-12-15-south-carolina-charleston",
       "date": "2026-12-15",
@@ -5617,7 +5626,7 @@
     }
   ],
   "model": {
-    "fitted_at": "2026-12-28T14:57:53.785330+00:00",
+    "fitted_at": "2026-12-29T14:04:44.769368+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {
