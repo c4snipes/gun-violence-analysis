@@ -1,5 +1,41 @@
 [
   {
+    "id": "gva-2027-01-01-pennsylvania-pittsburgh",
+    "date": "2027-01-01",
+    "state": "Pennsylvania",
+    "city": "Pittsburgh",
+    "killed": 0,
+    "injured": 7,
+    "source": "gva"
+  },
+  {
+    "id": "gva-2027-01-01-texas-houston",
+    "date": "2027-01-01",
+    "state": "Texas",
+    "city": "Houston",
+    "killed": 0,
+    "injured": 6,
+    "source": "gva"
+  },
+  {
+    "id": "gva-2027-01-01-maryland-aberdeen",
+    "date": "2027-01-01",
+    "state": "Maryland",
+    "city": "Aberdeen",
+    "killed": 1,
+    "injured": 3,
+    "source": "gva"
+  },
+  {
+    "id": "gva-2026-12-30-missouri-kansas-city",
+    "date": "2026-12-30",
+    "state": "Missouri",
+    "city": "Kansas City",
+    "killed": 1,
+    "injured": 3,
+    "source": "gva"
+  },
+  {
     "id": "gva-2026-12-27-california-french-camp",
     "date": "2026-12-27",
     "state": "California",
@@ -3983,51 +4019,6 @@
     "city": "Memphis",
     "killed": 0,
     "injured": 4,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2026-01-01-texas-dallas",
-    "date": "2026-01-01",
-    "state": "Texas",
-    "city": "Dallas",
-    "killed": 1,
-    "injured": 4,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2026-01-01-mississippi-jackson",
-    "date": "2026-01-01",
-    "state": "Mississippi",
-    "city": "Jackson",
-    "killed": 0,
-    "injured": 4,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2026-01-01-texas-houston",
-    "date": "2026-01-01",
-    "state": "Texas",
-    "city": "Houston",
-    "killed": 0,
-    "injured": 5,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-31-south-carolina-anderson",
-    "date": "2025-12-31",
-    "state": "South Carolina",
-    "city": "Anderson",
-    "killed": 0,
-    "injured": 4,
-    "source": "gva"
-  },
-  {
-    "id": "gva-2025-12-31-texas-round-rock",
-    "date": "2025-12-31",
-    "state": "Texas",
-    "city": "Round Rock",
-    "killed": 0,
-    "injured": 5,
     "source": "gva"
   },
   {

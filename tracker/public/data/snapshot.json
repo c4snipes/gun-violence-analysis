@@ -1,14 +1,13 @@
 {
-  "generated_at": "2027-01-01T14:02:35.067Z",
+  "generated_at": "2027-01-02T12:45:14.061Z",
   "window_days": 365,
   "totals_by_source": [
     {
       "source": "gva",
-      "incidents": 438,
-      "killed": 423,
-      "injured": 1871,
-      "latest_incident_date": "2026-12-27",
-      "stale_since": "2027-01-01T14:02:35.068Z"
+      "incidents": 441,
+      "killed": 425,
+      "injured": 1886,
+      "latest_incident_date": "2027-01-01"
     },
     {
       "source": "mother_jones",
@@ -628,10 +627,10 @@
       "population": 6285380,
       "counts_by_source": {
         "gva": {
-          "incidents": 9,
-          "killed": 8,
-          "injured": 41,
-          "per_100k": 0.14318943325622316
+          "incidents": 10,
+          "killed": 9,
+          "injured": 44,
+          "per_100k": 0.15909937028469243
         },
         "mother_jones": {
           "incidents": 0,
@@ -783,10 +782,10 @@
       "population": 6297538,
       "counts_by_source": {
         "gva": {
-          "incidents": 16,
-          "killed": 17,
-          "injured": 59,
-          "per_100k": 0.254067541950521
+          "incidents": 17,
+          "killed": 18,
+          "injured": 62,
+          "per_100k": 0.26994676332242856
         },
         "mother_jones": {
           "incidents": 0,
@@ -1186,10 +1185,10 @@
       "population": 13073016,
       "counts_by_source": {
         "gva": {
-          "incidents": 15,
+          "incidents": 16,
           "killed": 19,
-          "injured": 49,
-          "per_100k": 0.11474016401418005
+          "injured": 56,
+          "per_100k": 0.12238950828179204
         },
         "mother_jones": {
           "incidents": 0,
@@ -1310,10 +1309,10 @@
       "population": 7378861,
       "counts_by_source": {
         "gva": {
-          "incidents": 11,
+          "incidents": 10,
           "killed": 9,
-          "injured": 51,
-          "per_100k": 0.14907449808310524
+          "injured": 47,
+          "per_100k": 0.13552227098464112
         },
         "mother_jones": {
           "incidents": 0,
@@ -1341,10 +1340,10 @@
       "population": 32101064,
       "counts_by_source": {
         "gva": {
-          "incidents": 43,
+          "incidents": 44,
           "killed": 51,
-          "injured": 194,
-          "per_100k": 0.13395194626570633
+          "injured": 200,
+          "per_100k": 0.13706710780676928
         },
         "mother_jones": {
           "incidents": 1,
@@ -1585,6 +1584,42 @@
     }
   ],
   "recent_incidents": [
+    {
+      "id": "gva-2027-01-01-pennsylvania-pittsburgh",
+      "date": "2027-01-01",
+      "state": "Pennsylvania",
+      "city": "Pittsburgh",
+      "killed": 0,
+      "injured": 7,
+      "source": "gva"
+    },
+    {
+      "id": "gva-2027-01-01-texas-houston",
+      "date": "2027-01-01",
+      "state": "Texas",
+      "city": "Houston",
+      "killed": 0,
+      "injured": 6,
+      "source": "gva"
+    },
+    {
+      "id": "gva-2027-01-01-maryland-aberdeen",
+      "date": "2027-01-01",
+      "state": "Maryland",
+      "city": "Aberdeen",
+      "killed": 1,
+      "injured": 3,
+      "source": "gva"
+    },
+    {
+      "id": "gva-2026-12-30-missouri-kansas-city",
+      "date": "2026-12-30",
+      "state": "Missouri",
+      "city": "Kansas City",
+      "killed": 1,
+      "injured": 3,
+      "source": "gva"
+    },
     {
       "id": "gva-2026-12-27-california-french-camp",
       "date": "2026-12-27",
@@ -5561,72 +5596,63 @@
       "killed": 2,
       "injured": 2,
       "source": "gva"
-    },
-    {
-      "id": "gva-2026-01-02-tennessee-memphis",
-      "date": "2026-01-02",
-      "state": "Tennessee",
-      "city": "Memphis",
-      "killed": 0,
-      "injured": 4,
-      "source": "gva"
     }
   ],
   "model": {
-    "fitted_at": "2027-01-01T14:02:32.974529+00:00",
+    "fitted_at": "2027-01-02T12:44:40.327851+00:00",
     "n_states": 50,
     "outcome": "firearm_mortality_rate",
     "ols": {
-      "r_squared": 0.7744387844731888,
-      "adj_r_squared": 0.7429651264927035,
+      "r_squared": 0.7744387844731889,
+      "adj_r_squared": 0.7429651264927036,
       "coefficients": [
         {
           "name": "gun_reg_pct",
-          "coef": 51.66128296313414,
-          "std_err": 8.155073168692816,
-          "p_value": 2.3755004915170786e-10,
-          "ci_low": 35.67763326120728,
-          "ci_high": 67.64493266506099
+          "coef": 51.66128296308126,
+          "std_err": 8.155073168509297,
+          "p_value": 2.375500489420613e-10,
+          "ci_low": 35.677633261514096,
+          "ci_high": 67.64493266464842
         },
         {
           "name": "poverty_rate",
-          "coef": 0.5659741408904146,
-          "std_err": 0.54358946878926,
-          "p_value": 0.2977923082408451,
-          "ci_low": -0.4994416403117947,
-          "ci_high": 1.631389922092624
+          "coef": 0.5659741408804222,
+          "std_err": 0.5435894687903121,
+          "p_value": 0.2977923082503102,
+          "ci_low": -0.4994416403238493,
+          "ci_high": 1.6313899220846937
         },
         {
           "name": "median_household_income",
-          "coef": -0.0000014088660476194533,
-          "std_err": 0.00017963777990462028,
-          "p_value": 0.9937424023813013,
-          "ci_low": -0.0003534924449234083,
-          "ci_high": 0.00035067471282816936
+          "coef": -0.0000014088660496839098,
+          "std_err": 0.00017963777990535282,
+          "p_value": 0.9937424023721575,
+          "ci_low": -0.0003534924449269085,
+          "ci_high": 0.0003506747128275407
         },
         {
           "name": "credit_score",
-          "coef": -0.15657651814078413,
-          "std_err": 0.07131871386224324,
-          "p_value": 0.028131486753839748,
-          "ci_low": -0.29635862873449836,
-          "ci_high": -0.016794407547069873
+          "coef": -0.1565765181407771,
+          "std_err": 0.07131871386214772,
+          "p_value": 0.028131486753636088,
+          "ci_low": -0.29635862873430413,
+          "ci_high": -0.01679440754725009
         },
         {
           "name": "pop_density",
-          "coef": -0.008344859309653707,
-          "std_err": 0.0030129971403884412,
-          "p_value": 0.005612160254611355,
-          "ci_low": -0.014250225190337223,
-          "ci_high": -0.0024394934289701893
+          "coef": -0.008344859309647751,
+          "std_err": 0.003012997140398639,
+          "p_value": 0.005612160254806908,
+          "ci_low": -0.014250225190351257,
+          "ci_high": -0.0024394934289442465
         },
         {
           "name": "gov_party_rep",
-          "coef": 1.7239646321360378,
-          "std_err": 1.0174453741777985,
-          "p_value": 0.09018833085858448,
-          "ci_low": -0.2701916574893264,
-          "ci_high": 3.718120921761402
+          "coef": 1.7239646321360402,
+          "std_err": 1.0174453741793725,
+          "p_value": 0.09018833085908178,
+          "ci_low": -0.27019165749240903,
+          "ci_high": 3.7181209217644895
         }
       ]
     },
